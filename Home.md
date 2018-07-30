@@ -14,7 +14,7 @@ Simply put, the transmitter collects the user defined strings and converts them 
 The receiver offers an interface for recording the transmitted waveform and saves it to file. This waveform is then synchronized using a matched filter, and the recovered modulated signal is concatenated and saved to file. Then the waveform is demodulated and the resulting binary data is converted back to a string. This string is added to json file and displayed in chat history.
 
 ## Objects Used in Workflow
-# Transmitter
+### Transmitter
 
 The transmitter object is a class that deals with the high-level algorithmic process of generating the modulated waveform. This is achieved by first initializing the parameters required for effective modulation, these being sample rate, symbol duration, the number of carriers and source string.
 
