@@ -31,6 +31,9 @@ This synchronized waveform was then demodulated using a correlation based FSK de
 
 ![image](https://user-images.githubusercontent.com/21218897/43403797-a671c462-9433-11e8-9f2d-a2d0ba488679.png)
 
+### String handler
+The string handler was used to convert both the user entered characters into UTF-16 binary arrays, and the demodulated binary arrays from UTF-16 to Java based strings. The conversion from characters to UTF-16 was done by finding the UTF-16 value of each character in the user entered string and the conversion from UTF-16 to characters was done through the use of Java based StringBuilder object.
+
 ### Audio Handler
 The audio handler essentially worked as an interface for the wave-file library. It was able to take in modulated data streams and call the wav-file library to write them to storage. In order to do this, the audio handler checked permissions and created files and directories accordingly. Furthermore, the audio handler enabled reading the recorded wav-files from storage through the use of the wav-file library.
 
